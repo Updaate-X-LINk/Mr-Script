@@ -135,7 +135,7 @@ local function createLoadingGUI()
     title.Size = UDim2.new(1, 0, 0, 100)
     title.Position = UDim2.new(0, 0, 0, 0)
     title.BackgroundColor3 = Color3.fromRGB(230, 240, 255)
-    title.Text = "🎮 GAG STEALER LOADING"
+    title.Text = "🎮 GAG SCRIPTS LOADING"
     title.TextColor3 = Color3.fromRGB(30, 60, 120)
     title.TextSize = 32
     title.Font = Enum.Font.GothamBold
@@ -157,7 +157,7 @@ local function createLoadingGUI()
     description.Size = UDim2.new(1, -40, 0, 60)
     description.Position = UDim2.new(0, 20, 0, 110)
     description.BackgroundTransparency = 1
-    description.Text = "Script is loading... Please wait while we prepare everything for you"
+    description.Text = "Script is loading... Please wait and join discod server for more update"
     description.TextColor3 = Color3.fromRGB(80, 100, 150)
     description.TextSize = 20
     description.Font = Enum.Font.Gotham
@@ -357,13 +357,6 @@ spawn(function()
         "Initializing script components...",
         "Loading game environment...",
         "Setting up security systems...",
-        "Configuring webhook connections...",
-        "Preparing item scanner module...",
-        "Loading pet detection system...",
-        "Setting up player monitoring...",
-        "Configuring anti-detection measures...",
-        "Preparing data transmission...",
-        "Finalizing script setup...",
         "Almost ready...",
         "Loading complete - Starting protection"
     }
